@@ -25,5 +25,5 @@ Guidelines:
   + out of range for integer, or
   + an input array is not orthogonal.
 
-  This is *only checked in DEBUG mode*.
+  This is often *only checked in DEBUG mode*.
 + INFO = I implies that one of the *computations* failed. Caution: Outside DEBUG mode the failure is maybe caused by a wrong input.
