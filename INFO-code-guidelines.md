@@ -18,12 +18,12 @@ Every subroutine provides an INFO code as in the following example:
  
 Guidelines:
 + INFO is an *integer* variable intended for (inout). 
-+ INFO is the *last* parameter of the subroutine.
-+ INFO = 0 implies always *successful* computation
++ INFO is the *last* parameter.
++ INFO = 0 implies always *successful* computation.
 + INFO = -I implies that the Ith input does not fulfill the requirements, e.g.,
-  + contains NAN or INF for floating point numbers
-  + out of range for integer
-  + input array is not orthogonal
+  + contains NAN or INF for floating point numbers,
+  + out of range for integer, or
+  + an input array is not orthogonal.
 
   This is *only checked in DEBUG mode*.
 + INFO = I implies that one of the *computations* failed. Caution: Outside DEBUG mode the failure is maybe caused by a wrong input.
