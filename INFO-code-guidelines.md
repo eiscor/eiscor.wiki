@@ -27,4 +27,5 @@ Guidelines:
 
   This is often *only checked in DEBUG mode*.
 + INFO = J implies that one of the *computations* failed. Caution: Outside DEBUG mode the failure is maybe caused by a wrong input.
++ For non-expert routines INFO code is only checked in DEBUG mode.
 + In DEBUG mode INFO should be checked every time a subroutine is called. In the event INFO does not equal 0 after a subroutine is called, the INFO code must be reported using the subroutine __u_infocode_check__. This subroutine prints the INFO code from the __last failed subroutine__ and overwrites it with the relevant INFO code for the current subroutine. 
