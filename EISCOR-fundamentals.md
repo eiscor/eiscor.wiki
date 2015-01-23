@@ -9,7 +9,6 @@ To manipulate core transformations efficiently and uniformly EISCOR has a set of
 The core construction routines are designed to create core transformations from user supplied data. Here is the current list of core construction routines:
 + d_rot2_vec2gen
 + z_rot3_vec3gen
-+ z_rot3_vec4gen
 
 Each of these routines constructs a core transformation based on different types of user input. Every core construction routine must adhere to the following guidelines:
 + The first line of the source file must be __#include "eiscor.h"__
